@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" role="img" aria-label="Design system de una corporación internacional de moda, dentro de una de las webs más visitadas del mundo." fill="none">
+<title>Design system de una corporación internacional de moda, dentro de una de las webs más visitadas del mundo.</title>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".06"/></pattern><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0d12"/><stop offset=".25" stop-color="#0b0d12" stop-opacity="0"/></linearGradient>
+<style>
+.sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.tag { font-size: 12.5px; fill: #c6f432; letter-spacing: 2px; font-weight: 700; }
+.ttl { font-size: 33px; font-weight: 800; fill: #f0f6fc; letter-spacing: -1px; }
+.dsc { font-size: 16.5px; fill: #8b949e; }
+.cta { font-size: 12.5px; fill: #f0f6fc; letter-spacing: 1.5px; font-weight: 600; }
+.arr { animation: nudge 1.6s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateX(5px); } }
+.in { animation: in .9s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes in { from { opacity: 0; transform: translateY(12px); } }
+
+.pop { animation: pop .6s cubic-bezier(.3,1.6,.5,1) both; transform-box: fill-box; transform-origin: center; }
+@keyframes pop { from { transform: scale(0); } }
+.aa { font-size: 46px; font-weight: 800; fill: #f0f6fc; letter-spacing: -1px; }
+.fadein { animation: in .8s ease-out both; }
+.grow { transform-box: fill-box; transform-origin: left; animation: gr .8s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes gr { from { transform: scaleX(0); } }
+.blink { animation: bl 1s steps(1) infinite; }
+@keyframes bl { 50% { opacity: 0; } }
+</style>
+</defs>
+
+<clipPath id="cc"><rect width="600" height="250" rx="18"/></clipPath>
+<g clip-path="url(#cc)">
+<rect width="600" height="250" fill="#0b0d12"/>
+<rect x="330" width="270" height="250" fill="url(#dots)"/>
+<rect x="330" width="270" height="250" fill="url(#fade)"/>
+<rect class="pop" style="animation-delay:0.2s" x="378" y="34" width="30" height="30" rx="8" fill="#f0f6fc" stroke="#fff" stroke-opacity=".12"/>
+<rect class="pop" style="animation-delay:0.3s" x="418" y="34" width="30" height="30" rx="8" fill="#8b949e" stroke="#fff" stroke-opacity=".12"/>
+<rect class="pop" style="animation-delay:0.4s" x="458" y="34" width="30" height="30" rx="8" fill="#2b313c" stroke="#fff" stroke-opacity=".12"/>
+<rect class="pop" style="animation-delay:0.5s" x="498" y="34" width="30" height="30" rx="8" fill="#c6f432" stroke="#fff" stroke-opacity=".12"/>
+<rect class="pop" style="animation-delay:0.6s" x="538" y="34" width="30" height="30" rx="8" fill="#22d3ee" stroke="#fff" stroke-opacity=".12"/>
+<text class="sans aa fadein" style="animation-delay:.8s" x="378" y="122">Aa</text>
+<rect class="grow" style="animation-delay:0.90s" x="452" y="90" width="92" height="10" rx="5.0" fill="#2b313c"/>
+<rect class="grow" style="animation-delay:1.02s" x="452" y="104" width="120" height="8" rx="4.0" fill="#2b313c"/>
+<rect class="grow" style="animation-delay:1.14s" x="452" y="118" width="70" height="6" rx="3.0" fill="#2b313c"/>
+<g class="fadein" style="animation-delay:1.3s"><rect x="378" y="150" width="96" height="34" rx="17" fill="#c6f432"/><rect x="402" y="164" width="48" height="6" rx="3" fill="#0b0d12"/></g>
+<g class="fadein" style="animation-delay:1.45s"><rect x="484" y="150" width="96" height="34" rx="17" stroke="#fff" stroke-opacity=".35"/><rect x="508" y="164" width="48" height="6" rx="3" fill="#8b949e"/></g>
+<g class="fadein" style="animation-delay:1.6s"><rect x="378" y="196" width="202" height="30" rx="8" fill="#fff" fill-opacity=".04" stroke="#fff" stroke-opacity=".18"/><rect x="390" y="208" width="2" height="12" fill="#c6f432" class="blink"/></g>
+</g>
+<rect x=".5" y=".5" width="599" height="249" rx="18" stroke="#fff" stroke-opacity=".09"/>
+<g class="in">
+<text class="mono tag" x="30" y="44">DESIGN SYSTEM · MODA</text>
+<text class="sans ttl" x="28" y="92">Design system</text>
+<text class="sans dsc" x="30" y="128">El design system de una corporación</text><text class="sans dsc" x="30" y="151">internacional de moda, en una de las</text><text class="sans dsc" x="30" y="174">webs más visitadas del mundo.</text>
+<rect x="30" y="196" width="121" height="30" rx="15" stroke="#fff" stroke-opacity=".18"/>
+<text class="mono cta" x="46" y="215">VER CASO</text>
+<g class="arr"><path d="M121 211h12m-5-5 5 5-5 5" stroke="#c6f432" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 110" width="1200" height="110" role="img" aria-label="Marcas con las que he trabajado: Nike, Timberland, Reebok y Audi, entre más de 500 clientes" fill="none">
+<title>Marcas con las que he trabajado: Nike, Timberland, Reebok y Audi, entre más de 500 clientes</title>
+<defs>
+<linearGradient id="fm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset=".12" stop-color="#fff"/><stop offset=".88" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="110"><rect width="1200" height="110" fill="url(#fm)"/></mask>
+<style>
+.sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.b { font-size: 26px; font-weight: 800; letter-spacing: 3px; fill: #f0f6fc; fill-opacity: .82; }
+.track { animation: mq 22s linear infinite; }
+@keyframes mq { to { transform: translateX(-1200px); } }
+</style>
+</defs>
+<rect x=".5" y=".5" width="1199" height="109" rx="20" fill="#0b0d12" stroke="#ffffff" stroke-opacity=".09"/><g mask="url(#m)"><g class="track"><text class="sans b" x="83" y="66" text-anchor="middle">NIKE</text><path d="M167 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="315" y="66" text-anchor="middle">TIMBERLAND</text><path d="M463 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="568" y="66" text-anchor="middle">REEBOK</text><path d="M673 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="756" y="66" text-anchor="middle">AUDI</text><path d="M840 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="1020" y="66" text-anchor="middle">+500 CLIENTES</text><path d="M1200 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="1283" y="66" text-anchor="middle">NIKE</text><path d="M1367 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="1515" y="66" text-anchor="middle">TIMBERLAND</text><path d="M1663 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="1768" y="66" text-anchor="middle">REEBOK</text><path d="M1873 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="1956" y="66" text-anchor="middle">AUDI</text><path d="M2040 50l5 5-5 5-5-5z" fill="#c6f432"/><text class="sans b" x="2220" y="66" text-anchor="middle">+500 CLIENTES</text><path d="M2400 50l5 5-5 5-5-5z" fill="#c6f432"/></g></g>
+</svg>

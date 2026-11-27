@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 250" width="600" height="250" role="img" aria-label="kpyanalizer — Analizador de KPIs para informes de marketing y SEO." fill="none">
+<title>kpyanalizer — Analizador de KPIs para informes de marketing y SEO.</title>
+<defs>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".06"/></pattern><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0d12"/><stop offset=".25" stop-color="#0b0d12" stop-opacity="0"/></linearGradient>
+<style>
+.sans { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+
+.tag { font-size: 12.5px; fill: #c6f432; letter-spacing: 2px; font-weight: 700; }
+.ttl { font-size: 33px; font-weight: 800; fill: #f0f6fc; letter-spacing: -1px; }
+.dsc { font-size: 16.5px; fill: #8b949e; }
+.cta { font-size: 12.5px; fill: #f0f6fc; letter-spacing: 1.5px; font-weight: 600; }
+.arr { animation: nudge 1.6s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: translateX(5px); } }
+.in { animation: in .9s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes in { from { opacity: 0; transform: translateY(12px); } }
+
+.b { transform-box: fill-box; transform-origin: bottom; animation: by 1s cubic-bezier(.2,.8,.2,1) both; }
+@keyframes by { from { transform: scaleY(0); } }
+.ln { animation: ln 1.6s ease-out .8s both; }
+@keyframes ln { from { stroke-dashoffset: 1; } }
+.dot { animation: dp 1.6s ease-in-out 2.4s infinite both; transform-box: fill-box; transform-origin: center; }
+@keyframes dp { 0% { transform: scale(0); } 30% { transform: scale(1.3); } 60%,100% { transform: scale(1); } }
+.pill { animation: in .8s ease-out 2.2s both; }
+.kp { font-size: 12px; font-weight: 700; fill: #c6f432; }
+</style>
+</defs>
+
+<clipPath id="cc"><rect width="600" height="250" rx="18"/></clipPath>
+<g clip-path="url(#cc)">
+<rect width="600" height="250" fill="#0b0d12"/>
+<rect x="330" width="270" height="250" fill="url(#dots)"/>
+<rect x="330" width="270" height="250" fill="url(#fade)"/>
+<rect class="b" style="animation-delay:0.20s" x="382" y="157" width="14" height="48" rx="3" fill="#2b313c"/>
+<rect class="b" style="animation-delay:0.28s" x="406" y="135" width="14" height="70" rx="3" fill="#2b313c"/>
+<rect class="b" style="animation-delay:0.36s" x="430" y="147" width="14" height="58" rx="3" fill="#2b313c"/>
+<rect class="b" style="animation-delay:0.44s" x="454" y="113" width="14" height="92" rx="3" fill="#2b313c"/>
+<rect class="b" style="animation-delay:0.52s" x="478" y="125" width="14" height="80" rx="3" fill="#2b313c"/>
+<rect class="b" style="animation-delay:0.60s" x="502" y="87" width="14" height="118" rx="3" fill="#2b313c"/>
+<rect class="b" style="animation-delay:0.68s" x="526" y="101" width="14" height="104" rx="3" fill="#2b313c"/>
+<rect class="b" style="animation-delay:0.76s" x="550" y="65" width="14" height="140" rx="3" fill="#2b313c"/>
+<path class="ln" d="M389 143L413 121L437 133L461 99L485 111L509 73L533 87L557 51" stroke="#c6f432" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" pathLength="1" stroke-dasharray="1"/>
+<circle class="dot" cx="557" cy="51" r="5" fill="#c6f432"/>
+<g class="pill"><rect x="372" y="30" width="86" height="28" rx="14" fill="#c6f432" fill-opacity=".12" stroke="#c6f432" stroke-opacity=".5"/><text class="mono kp" x="415" y="49" text-anchor="middle">KPI ↑</text></g>
+<path d="M372 205.5H580" stroke="#fff" stroke-opacity=".15"/>
+</g>
+<rect x=".5" y=".5" width="599" height="249" rx="18" stroke="#fff" stroke-opacity=".09"/>
+<g class="in">
+<text class="mono tag" x="30" y="44">DATA · MARKETING · SEO</text>
+<text class="sans ttl" x="28" y="92">kpyanalizer</text>
+<text class="sans dsc" x="30" y="128">Analizador de KPIs para informes</text><text class="sans dsc" x="30" y="151">de marketing y SEO.</text>
+<rect x="30" y="196" width="121" height="30" rx="15" stroke="#fff" stroke-opacity=".18"/>
+<text class="mono cta" x="46" y="215">VER REPO</text>
+<g class="arr"><path d="M121 211h12m-5-5 5 5-5 5" stroke="#c6f432" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+
+</svg>
